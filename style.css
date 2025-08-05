@@ -1,0 +1,14 @@
+header{
+    color: rgb(0, 0, 0);
+    margin: 60px;
+}
+h4{
+    
+    color: rgb(0, 0, 0);
+    margin: 77px;
+}
+.produto{
+    border: 3px solid rgb(128, 128, 128); 
+    border-radius: 10px;
+    box-shadow: 0 4px 8px gray;
+}
